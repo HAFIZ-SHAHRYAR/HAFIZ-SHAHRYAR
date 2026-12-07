@@ -26,6 +26,14 @@ I am developing my skills in programming, mathematics, statistics and machine le
 - Protein bioinformatics and structural biology
 - Artificial intelligence in life sciences
 
+<div align="center">
+
+<img src="./assets/pangenome.svg" width="100%" alt="Conceptual pangenome illustration showing core, accessory and unique genes" />
+
+*Pangenomics — exploring shared and variable gene content across genomes. Illustrative, not research data.*
+
+</div>
+
 ## 💻 My Growing Toolkit
 
 <div align="center">

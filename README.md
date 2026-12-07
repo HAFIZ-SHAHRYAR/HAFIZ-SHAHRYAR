@@ -23,7 +23,7 @@ I am developing my skills in programming, mathematics, statistics and machine le
 - Computational biology and bioinformatics
 - Immunology and immunoinformatics
 - Computational antigen discovery and vaccinology
-- Protein bioinformatics and structural biology
+- Protein bioinformatics, structure prediction and protein–protein interactions
 - Artificial intelligence in life sciences
 
 <div align="center">
@@ -31,6 +31,14 @@ I am developing my skills in programming, mathematics, statistics and machine le
 <img src="./assets/pangenome.svg" width="100%" alt="Conceptual pangenome illustration showing core, accessory and unique genes" />
 
 *Pangenomics — exploring shared and variable gene content across genomes. Illustrative, not research data.*
+
+</div>
+
+<div align="center">
+
+<img src="./assets/protein-structure.svg" width="100%" alt="Conceptual illustration of protein folding and protein–protein interactions" />
+
+*Structural bioinformatics — learning how protein structures are predicted and how proteins interact. Conceptual illustration, not research data.*
 
 </div>
 

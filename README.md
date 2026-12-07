@@ -23,7 +23,7 @@ I am developing my skills in programming, mathematics, statistics and machine le
 - Computational biology and bioinformatics
 - Immunology and immunoinformatics
 - Computational antigen discovery and vaccinology
-- Protein bioinformatics, structure prediction and protein–protein interactions
+- Comparative proteomics, pan-proteomics and protein bioinformatics
 - Artificial intelligence in life sciences
 
 <div align="center">
@@ -36,11 +36,9 @@ I am developing my skills in programming, mathematics, statistics and machine le
 
 <div align="center">
 
-<img src="https://cdn.rcsb.org/images/structures/1brs_assembly-1.jpeg" width="65%" alt="Experimentally determined barnase–barstar protein complex, PDB 1BRS" />
+<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/2349f4cccc668e02bcc6e7219e8cbb0b5434bef2/assets/pan-proteome-landscape.svg" width="100%" alt="Animated conceptual pan-proteome protein family presence and absence matrix and radial landscape" />
 
-**Protein structure prediction &amp; molecular interactions**
-
-*Learning AlphaFold-style structural bioinformatics. Shown: an experimental protein complex, [PDB 1BRS](https://www.rcsb.org/structure/1BRS), from RCSB PDB; not an AlphaFold 3 prediction.*
+*Pan-proteomics — exploring core, accessory and unique protein families across proteomes. Illustrative, not research data.*
 
 </div>
 

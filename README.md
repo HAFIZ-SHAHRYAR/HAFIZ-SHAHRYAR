@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081C30,50:116A7B,100:39B8B0&height=190&section=header&text=Hafiz%20Shahryar&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20Computational%20Biologist&descAlignY=58&descSize=19" alt="Hafiz Shahryar — Aspiring Computational Biologist" />
+<img src="./assets/immunology-banner.svg" width="100%" alt="Hafiz Shahryar — Aspiring Computational Biologist, with illustrations of a macrophage, bacteria and surface antigens" />
 
 ### 🧬 Exploring biology through code
 

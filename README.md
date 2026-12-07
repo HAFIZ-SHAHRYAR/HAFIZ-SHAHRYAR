@@ -28,7 +28,7 @@ I am developing my skills in programming, mathematics, statistics and machine le
 
 <div align="center">
 
-<img src="./assets/pangenome.svg" width="100%" alt="Conceptual pangenome illustration showing core, accessory and unique genes" />
+<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/4426201a89409016f58bd05415876b1cbc14a063/assets/pangenome.svg" width="100%" alt="Conceptual pangenome illustration showing core, accessory and unique genes" />
 
 *Pangenomics — exploring shared and variable gene content across genomes. Illustrative, not research data.*
 
@@ -36,7 +36,7 @@ I am developing my skills in programming, mathematics, statistics and machine le
 
 <div align="center">
 
-<img src="./assets/protein-structure.svg" width="100%" alt="Conceptual illustration of protein folding and protein–protein interactions" />
+<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/f9c361ebd162708414ff701cff79ae7e893237b9/assets/protein-structure.svg" width="100%" alt="Conceptual illustration of protein folding and protein–protein interactions" />
 
 *Structural bioinformatics — learning how protein structures are predicted and how proteins interact. Conceptual illustration, not research data.*
 

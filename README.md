@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/89b2d9738678dd53566aa1991b013990c1862172/assets/phagocytosis-banner.svg" width="100%" alt="Hafiz Shahryar — Aspiring Computational Biologist, with animated macrophage phagocytosis and bacterial antigens" />
+<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/918a3473b39cfb7ad2478723cb4eb764743e8bad/assets/phagocytosis-name-banner.svg" width="100%" alt="Hafiz Shahryar — Aspiring Computational Biologist, with animated macrophage phagocytosis and bacterial antigens" />
 
 ### 🧬 Exploring biology through code
 
@@ -36,9 +36,11 @@ I am developing my skills in programming, mathematics, statistics and machine le
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HAFIZ-SHAHRYAR/HAFIZ-SHAHRYAR/d572761b756849392a2d0cae5242c239180cf2bd/assets/protein-ribbon.svg" width="100%" alt="Conceptual illustration of protein folding and protein–protein interactions" />
+<img src="https://cdn.rcsb.org/images/structures/1brs_assembly-1.jpeg" width="65%" alt="Experimentally determined barnase–barstar protein complex, PDB 1BRS" />
 
-*Structural bioinformatics — learning how protein structures are predicted and how proteins interact. Conceptual illustration, not research data.*
+**Protein structure prediction &amp; molecular interactions**
+
+*Learning AlphaFold-style structural bioinformatics. Shown: an experimental protein complex, [PDB 1BRS](https://www.rcsb.org/structure/1BRS), from RCSB PDB; not an AlphaFold 3 prediction.*
 
 </div>
 
